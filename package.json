@@ -15,16 +15,16 @@
     "@octokit/rest": "^22.0.1",
     "markdown-to-txt": "^2.0.1",
     "octokit": "^5.0.7",
-    "short-uuid": "^6.0.3",
+    "short-uuid": "^7.0.1",
     "word-count": "^0.3.1"
   },
   "devDependencies": {
-    "@aws-sdk/client-dynamodb": "^3.1186.0",
-    "@aws-sdk/client-secrets-manager": "^3.1186.0",
-    "@aws-sdk/client-sfn": "^3.1186.0",
-    "@aws-sdk/util-dynamodb": "^3.996.10",
+    "@aws-sdk/client-dynamodb": "^3.1194.0",
+    "@aws-sdk/client-secrets-manager": "^3.1194.0",
+    "@aws-sdk/client-sfn": "^3.1194.0",
+    "@aws-sdk/util-dynamodb": "^3.996.11",
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "globals": "^17.15.0"
   }
 }
